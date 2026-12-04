@@ -80,6 +80,20 @@ In `data.js`, find the current year inside `news: [ ... ]` and add an item at th
 
 `type` can be any short label (Talk, Outreach, Field Work, Service, Award, Paper, and so on).
 
+**To highlight an item**, add one line, `highlight: true,`, anywhere inside that item's braces (put a comma after the line above it if it doesn't already end in one). The type label then appears filled in with the accent color, like the CV button on the home page:
+
+```js
+{
+  type: "Talk",
+  highlight: true,
+  date: "Mar 2027",
+  title: "Title of the talk",
+  where: "Venue or location"
+},
+```
+
+To remove the highlight, delete that line (or change `true` to `false`). You can highlight as many items as you like, but it stands out most when only a few are filled in. If you later turn on the home page news feed, highlights show there too. To change the highlight color, edit `.news-type.is-highlight` in `assets/css/style.css`; by default it uses the same `--accent` color as the CV button.
+
 ### Add a new year to the News page
 
 Copy this block and paste it just under `news: [`, above the most recent year:
@@ -140,7 +154,7 @@ Do this once. It keeps a backup of the old site so nothing is lost.
    git commit -m "Replace academicpages with new site"
    git push
    ```
-5. On GitHub, go to **Settings > Pages** and confirm the source is **Deploy from a branch**, with branch `main` and folder `/ (root)`.
+5. On GitHub, open your **repository** (not your account menu) at https://github.com/kahartig/kahartig.github.io, click its **Settings** tab, then click **Pages** in the left sidebar under "Code and automation". Under **Build and deployment**, set **Source** to **Deploy from a branch**, with branch `main` and folder `/ (root)`, and click **Save**. (The "Pages" page under your account settings is a different page about verified domains; you don't need it.)
 6. Visit https://kahartig.github.io after a minute or two.
 
 Old academicpages addresses (for example, `/publications/`) will no longer exist. If other websites link to them, those links will show a "page not found" error. Your CV link, `https://kahartig.github.io/Kara_Hartig_CV.pdf`, will keep working with the new file.
