@@ -93,6 +93,8 @@ const SITE_DATA = {
        date    shown as written, such as "Sep 2026" or "Aug–Oct 2026"
        title   the main line
        where   venue or location (optional; use "" to leave blank)
+       highlight   optional: add  highlight: true,  to fill in the type label
+                   (see UPDATING.md); leave it out for a normal item
 
      To add a new year, copy a whole { year: ..., items: [ ... ] } block and
      paste it ABOVE the most recent year.

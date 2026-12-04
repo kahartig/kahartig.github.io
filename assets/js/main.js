@@ -72,7 +72,7 @@
     return (
       '<li class="news-item">' +
       '<span class="news-date">' + esc(item.date) + "</span>" +
-      '<span class="news-type">' + esc(item.type) + "</span>" +
+      '<span class="news-type' + (item.highlight ? " is-highlight" : "") + '">' + esc(item.type) + "</span>" +
       '<div class="news-text"><span class="news-title">' + esc(item.title) + "</span>" +
       (item.where ? '<span class="news-where">' + esc(item.where) + "</span>" : "") +
       "</div></li>"
