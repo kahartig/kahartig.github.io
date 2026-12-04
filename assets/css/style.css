@@ -198,10 +198,10 @@ a:hover { color: var(--accent-hover); }
 }
 .portrait img {
   width: 100%;
-  aspect-ratio: 1 / 1.08;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: 50% 28%;
-  border-radius: 18px;
+  object-position: 45% 40%;
+  border-radius: 50%;
   box-shadow: var(--shadow);
 }
 
@@ -365,6 +365,13 @@ a:hover { color: var(--accent-hover); }
   line-height: 1.5;
   color: var(--sage-text);
 }
+/* Highlighted item: the type label is filled in, like the CV button */
+.news-type.is-highlight {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+
 .news-title { font-weight: 600; }
 .news-where { display: block; color: var(--muted); font-size: 1rem; }
 
